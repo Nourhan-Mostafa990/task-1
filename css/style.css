@@ -1,0 +1,38 @@
+h2
+{
+    border :2px solid black; width:300;height:40;
+}
+div
+{
+    border:2px dotted black; width:350;height:340;
+}
+h3
+{
+  color:yellow ;
+  background-color: black;
+  font-size: 26;
+}
+p
+{ 
+    color: white;background: black;
+}
+button
+{
+color:white;
+background-color: blue;
+width:150;
+height:50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    
